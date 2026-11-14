@@ -42,6 +42,7 @@ body:
       placeholder: |
         Player
         Actor::BuiltInComponents
+      render: text
 
   - type: textarea
     id: symbols
@@ -51,3 +52,4 @@ body:
       placeholder: |
         ?getPosition@Actor@@QEBAAEBVVec3@@XZ
         ?tick@Player@@UEAAXXZ
+      render: text
