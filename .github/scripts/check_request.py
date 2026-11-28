@@ -495,7 +495,7 @@ def github_api(path: str, accept: str = "application/vnd.github+json") -> tuple[
 
 
 def check_mod_url(url: str, name: str | None) -> str | None:
-    """Checks that the mod URL is a public GitHub repository under its current name whose README.md names the mod."""
+    """Checks that the mod URL is a public GitHub repository under its current name and contains a README.md file."""
     m = GITHUB_REPO_RE.fullmatch(url.strip())
     if not m:
         return f"**Mod** `{url}` must be a GitHub repository URL like `https://github.com/<owner>/<repo>`."
@@ -526,9 +526,9 @@ def check_mod_url(url: str, name: str | None) -> str | None:
     # The readme endpoint also finds README.rst, docs/README.md, etc.
     if readme.get("path", "").lower() != "readme.md":
         return no_readme
-    text = base64.b64decode(readme.get("content", "")).decode("utf-8", "replace")
-    if squash(name) not in squash(text):
-        return f"**Mod** `{url}` does not mention the mod name `{name}` in its `README.md`."
+    # text = base64.b64decode(readme.get("content", "")).decode("utf-8", "replace")
+    # if squash(name) not in squash(text):
+    #     return f"**Mod** `{url}` does not mention the mod name `{name}` in its `README.md`."
     return None
 
 

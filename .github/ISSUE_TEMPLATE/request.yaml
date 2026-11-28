@@ -8,7 +8,7 @@ body:
       label: Mod
       description: >-
         Your mod's public GitHub repository, as `https://github.com/<owner>/<repo>`.
-        Use its current URL, not an old one that redirects. It must have a `README.md` that mentions the mod name in the issue title.
+        Use its current URL, not an old one that redirects. It must have a `README.md`.
       placeholder: https://github.com/LiteLDev/LeviLamina
     validations:
       required: true
