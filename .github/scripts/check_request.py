@@ -23,8 +23,8 @@ from msvc_demangle import DemangleError, Symbol, demangle
 # Platform -> (header directories, platform macro). LeviLamina headers only describe Windows,
 # so requests for other platforms can't be checked against them.
 PLATFORMS = {
-    "Server for Windows": (("src/mc", "src-server/mc"), "LL_PLAT_S"),
-    "Client for Windows": (("src/mc", "src-client/mc"), "LL_PLAT_C"),
+    "Server for Windows": (("src/common/common/mc", "src/server/common/mc"), "LL_PLAT_S"),
+    "Client for Windows": (("src/common/common/mc", "src/client/common/mc"), "LL_PLAT_C"),
     "Client for Android": None,
 }
 MAX_JUSTIFICATION_TOKENS = 200

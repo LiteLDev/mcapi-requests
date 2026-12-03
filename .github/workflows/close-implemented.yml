@@ -22,9 +22,9 @@ jobs:
           repository: LiteLDev/LeviLamina
           path: LeviLamina
           sparse-checkout: |
-            src/mc
-            src-client/mc
-            src-server/mc
+            src/client/common/mc
+            src/server/common/mc
+            src/common/common/mc
 
       - uses: actions/setup-python@v5
         with:
